@@ -2,6 +2,12 @@
 
 Backend-leaning full-stack engineer. I own production systems end-to-end — schema, data layer, API, infra, deploy — and ship the frontend on top. The engineering weight sits on the backend, data, and infrastructure side; the UI I build to make the system usable.
 
+<p align="center">
+  <a href="https://boot.dev/u/overcookedbath96">
+    <img src="https://api.boot.dev/v1/users/public/078abe3b-90b3-41ab-a3fc-e9d6518a1746/thumbnail" alt="Boot.dev Profile" />
+  </a>
+</p>
+
 **Currently shipping**
 - **[TrainerOS](https://aftrainer.app)** (v2.0.0) — full-stack PWA for personal trainers, gym owners, and self-tracking gym-goers. **77 users in production across all 5 role tiers** — 3 admins, 9 trainers, 23 self-tracking solo users, 41 clients invited via portal. Stripe LIVE mode, $7.99–$149/mo plans. I own it end-to-end: schema, RLS, auth flows, billing, real-time, push, edge functions, gamification engine, AI Coach, deployment.
 - **Streak Performance** (Juice Labz LLC, contract since Dec 2025) — migrating a golf fitness web app to a cross-platform mobile app in **Go + React Native (Expo)**, working directly with the founder on architecture and feature scope.
