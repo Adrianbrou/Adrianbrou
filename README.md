@@ -81,6 +81,8 @@ Power BI semantic model unifying sales, demographics, geography, and web-session
 
 **Associate in Arts (In Progress)**, Central Piedmont Community College, Charlotte, NC (Expected 2026)
 
+**Backend Developer Career Path**, [Boot.dev](https://boot.dev) (Python completed, Go track in progress)
+
 ## Certifications
 
 Microsoft Power BI Data Analyst · Oracle SQL Developer · Python Developer · Backend Developer Path Python · AWS Infrastructure & Cloud Computing · Linux Command Line · Git, GitHub & GitLab · Boot.dev (Go track in progress)
